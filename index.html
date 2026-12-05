@@ -143,4 +143,27 @@ else{A.innerHTML=`<h2>المزيد</h2><div class="cd"><b>حفظ بياناتك<
 function show2(s){$('#modal').innerHTML=`<div class="sheet"><img src="${s}" style="width:100%"><button class="btn" style="width:100%;margin-top:8px" onclick="closeM()">إغلاق</button></div>`;$('#modal').className='on'}
 $('#modal').onclick=e=>{if(e.target.id=='modal')closeM()};render();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+  <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyA2DxI29BZcNTZCKbD1KRY56WiSOiZFmz4",
+    authDomain: "mpe3at.firebaseapp.com",
+    projectId: "mpe3at",
+    storageBucket: "mpe3at.firebasestorage.app",
+    messagingSenderId: "784508555796",
+    appId: "1:784508555796:web:bbc74f1a0cb365d0abcd01",
+    measurementId: "G-5TY736WFEC"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
 </script></body></html>
